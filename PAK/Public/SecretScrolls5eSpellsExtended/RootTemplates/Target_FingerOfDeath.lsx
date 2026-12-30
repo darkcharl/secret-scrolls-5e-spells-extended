@@ -6,12 +6,12 @@
 			<children>
 				<node id="GameObjects">
 					<attribute id="DisplayName" type="TranslatedString" handle="5c2f947f-2d8f-4f35-871a-5ee58f85d85a" version="1"/>
-					<attribute id="Icon" type="FixedString" value="Item_LOOT_SCROLL_FingerOfDeath"/>
+					<attribute id="Icon" type="FixedString" value="Item_LOOT_SCROLL_FingerOfDeath_5e"/>
 					<attribute id="LevelName" type="FixedString" value=""/>
 					<attribute id="MapKey" type="FixedString" value="92b9fdf9-caa8-4bc5-86b3-aa206ddcf204"/>
 					<attribute id="Name" type="LSString" value=""/>
 					<attribute id="ParentTemplateId" type="FixedString" value="4ffd5c4b-4c56-4f05-a228-a33754bb1806"/>
-					<attribute id="Stats" type="FixedString" value="OBJ_Scroll_FingerOfDeath"/>
+					<attribute id="Stats" type="FixedString" value="OBJ_Scroll_FingerOfDeath_5e"/>
 					<attribute id="Type" type="FixedString" value="item"/>
 					<attribute id="_OriginalFileVersion_" type="int64" value="144115203108241810"/>
 					<children>
